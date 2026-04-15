@@ -1,0 +1,65 @@
+/* Estilos generales */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    text-align: center;
+    margin: 30px;
+}
+
+/* Título principal */
+h1 {
+    color: #2c3e50;
+    margin-bottom: 10px;
+}
+
+/* Secciones */
+section {
+    margin: 20px auto;
+    padding: 15px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    width: 80%;
+    max-width: 600px;
+}
+
+/* Subtítulos */
+h2 {
+    color: #e74c3c;
+    margin-bottom: 8px;
+}
+
+/* Párrafos */
+p {
+    color: #555;
+    font-size: 18px;
+    line-height: 1.5;
+}
+
+/* Imágenes */
+section img {
+    margin-top: 10px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    transition: transform 0.3s ease;
+}
+
+section img:hover {
+    transform: scale(1.05);
+}
+
+/* Botón o enlace */
+.boton {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #3498db;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 20px;
+    transition: background-color 0.3s ease;
+}
+
+.boton:hover {
+    background-color: #2980b9;
+}
